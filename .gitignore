@@ -1,0 +1,61 @@
+# ========== Unity Generated ==========
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# MemoryCaptures (profiling)
+MemoryCaptures/
+
+# ========== Unity Cache ==========
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Rider / VSCode / VS ==========
+.vscode/
+.idea/
+*.unityproj
+*.sln.iml
+
+# Visual Studio cache
+.vs/
+
+# ========== OS Files ==========
+.DS_Store
+Thumbs.db
+
+# ========== Addressables ==========
+ServerData/
+
+# ========== StreamingAssets (opsiyonel) ==========
+# Büyük dosyalar varsa açabilirsin
+# Assets/StreamingAssets/*
+
+# ========== Asset Store Tools ==========
+Assets/AssetStoreTools*
+
+# ========== Builds ==========
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.exe
+
+# ========== Crash Reports ==========
+sysinfo.txt
+
+# ========== FMOD (sen kullanıyorsun diye önemli) ==========
+Assets/StreamingAssets/*.bank.meta
+Assets/StreamingAssets/*.bank
+
+# Eğer bankları versionlamak istiyorsan yukarıyı sil
